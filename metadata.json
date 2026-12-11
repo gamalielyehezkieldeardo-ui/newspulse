@@ -1,0 +1,6 @@
+{
+  "name": "WartaNusa",
+  "description": "Portal berita terkini bertenaga Google News dengan dukungan PWA offline, mode gelap, dan notifikasi push.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
